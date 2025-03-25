@@ -3,7 +3,7 @@ Ensure you have the following before starting:
 - Raspberry Pi (with Raspberry Pi OS installed)
 - PIR Motion Sensor
 - Camera Module
-- Servo Motor
+- Motor
 - C++ Compiler (GCC/G++)
 - CMake for build management
 
