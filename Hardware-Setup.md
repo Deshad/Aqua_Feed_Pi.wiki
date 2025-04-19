@@ -128,3 +128,4 @@ All STL files are available in the [`3D_Files`](https://github.com/Deshad/Aqua_F
 // pH Sensor: V+ → 3.3V, GND → GND, OUT → ADS1115 A0
 // Motor: Positive → MOSFET Drain, Negative → GND
 // ADS1115: SDA → GPIO2, SCL → GPIO3
+![Schematic Diagram](https://github.com/Deshad/Aqua_Feed_Pi/blob/main/Project%20Details/Schematic_Diagram.png)
