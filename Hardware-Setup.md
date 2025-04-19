@@ -1,3 +1,4 @@
+https://github.com/Deshad/Aqua_Feed_Pi/blob/main/images/Project%20Image.jpg
 Connecting Components\
 PIR Motion Sensor\
 VCC → 5V (Pin 2)
