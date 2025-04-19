@@ -15,7 +15,7 @@
 
 
 ## 🖨️ 3D Printed Parts
-All STL files are available in the [`3D_Files`](https://github.com/Deshad/Aqua_Feed_Pi/tree/main) directory.
+All STL files are available in the [`3D_Files`](https://github.com/Deshad/Aqua_Feed_Pi/tree/main/3D_files) directory.
 
 
 **Printing Recommendations:**
