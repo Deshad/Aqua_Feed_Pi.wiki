@@ -1,3 +1,4 @@
+![diagram](https://github.com/Deshad/Aqua_Feed_Pi/blob/main/images/Aqua_Soft.png)
 ### 1️⃣ Clone the Repository
 ```bash
 git clone https://github.com/Deshad/Aqua_Feed_Pi.git
