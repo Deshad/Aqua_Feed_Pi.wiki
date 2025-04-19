@@ -11,7 +11,7 @@
 - [Wiring Diagram](#-wiring-diagram)
 - [Power Requirements](#-power-requirements)
 - [Troubleshooting](#-troubleshooting)
-- [Where to Buy](#-where-to-buy)
+
 
 ## 🛒 Component List
 
