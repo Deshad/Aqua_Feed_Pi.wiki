@@ -29,18 +29,11 @@
 ### Additional Requirements
 - **Power Supply**: 5V 3A USB-C for Raspberry Pi 5
 - **Breadboard & Jumper Wires**: Standard 400-point breadboard
-- **MOSFET Module**: For motor control (e.g., IRLB8721PbF)
-- **Waterproof Enclosure**: For pH sensor electronics
+
 
 ## 🖨️ 3D Printed Parts
-All STL files are available in the [`3D_Files`](https://github.com/YourUsername/Aqua_Feed_Pi/tree/main/3D_Files) directory.
+All STL files are available in the [`3D_Files`](https://github.com/Deshad/Aqua_Feed_Pi/tree/main/3D_Files) directory.
 
-| Part Name | Filament Type | Print Time | Supports Needed |
-|-----------|--------------|------------|-----------------|
-| Feed_Hopper.stl | PETG | 2h15m | No |
-| Motor_Bracket.stl | PLA+ | 45m | Yes |
-| Camera_Housing.stl | ASA | 3h30m | Yes |
-| Sensor_Mount.stl | PETG | 1h10m | No |
 
 **Printing Recommendations:**
 - Use Bambu Lab X1 Carbon or P1S printer
@@ -50,16 +43,100 @@ All STL files are available in the [`3D_Files`](https://github.com/YourUsername/
 
 ## 🔧 Assembly Instructions
 
-### Step 1: Mechanical Assembly
-1. **Mount the Motor**:
-   - Secure the DC motor to the 3D printed bracket using M3 screws
-   - Attach the auger screw to the motor shaft
-   - Position the feed hopper above the motor
+## 🏗️ Building the Case
 
-2. **Camera Installation**:
-   - Place the Pi Camera in the waterproof housing
-   - Position at a 30° angle facing the feeding area
-   - Secure with the included mounting clips
+### Printing the Components
+- **Print in sections** due to 3D printer size limitations:
+  - Base plate (200mm × 200mm maximum)
+  - Side panels (print vertically for strength)
+  - Top cover with feeding mechanism mount
+- **Recommended settings**:
+  - Layer height: 0.2mm
+  - Wall thickness: 1.2mm
+  - Infill density: 30% (rectangular pattern)
+
+### Assembly Process
+- **Use marine-grade epoxy** for joining parts:
+  1. Apply epoxy to mating surfaces
+  2. Clamp parts together for 24 hours
+  3. Wipe excess epoxy with isopropyl alcohol
+- **Waterproofing**:
+  - Apply silicone sealant to all internal seams
+  - Consider clear coat spray for exterior protection
+
+## ⚙️ Motor Installation
+
+### Spiral Auger Assembly
+1. **Attach spiral to motor shaft**:
+   - Use set screw to secure spiral
+   - Apply thread locker (Loctite 243 recommended)
+2. **Align feeder tube**:
+   - Maintain 1-2mm clearance around spiral
+   - Secure with M3 screws through mounting brackets
+3. **Test rotation**:
+   - Verify smooth movement without vibration
+   - Check for binding at different speeds
+
+### Mounting the Motor
+- **Installation steps**:
+  1. Position motor in 3D-printed mount
+  2. Align output shaft with feeder tube centerline
+  3. Secure with 4x M4 bolts (tighten diagonally)
+- **Vibration isolation**:
+  - Add rubber washers under mounting points
+  - Consider vibration-damping feet
+
+## 🖥️ Raspberry Pi Installation
+
+### Mounting Procedure
+1. **Position the Pi**:
+   - Align with pre-printed mounting holes
+   - Ensure GPIO pins face outward for easy access
+2. **Secure with screws**:
+   - Use 4x M2.5 screws (included with Pi case)
+   - Add nylon washers to prevent over-tightening
+3. **Cable management**:
+   - Route cables through designated channels
+   - Use zip ties to bundle wires neatly
+
+### Thermal Considerations
+- **Active cooling**:
+  - Install heatsink on SoC
+  - Add 5V fan if enclosure is sealed
+- **Ventilation**:
+  - Include vent holes near processor
+  - Avoid blocking airflow with cables
+
+## 📷 Camera & Sensors Installation
+
+### Component Placement
+- **Under-feeder mounting**:
+  - Pi Camera: Center-aligned with feeding tube
+  - PIR Sensor: Offset 45° left for motion detection
+  - pH Sensor: Offset 45° right near water line
+- **Wiring channels**:
+  - Dedicated tunnels below feeder tube
+  - Strain relief at all entry points
+
+### Waterproofing Measures
+- **Camera**:
+  - Use waterproof case with glass lens
+  - Apply dielectric grease to connector
+- **pH Sensor**:
+  - Seal cable entry point with silicone
+  - Keep electronics above water line
+- **General**:
+  - Conformal coating for all PCBs
+  - Waterproof grommets for wire passthroughs
+
+## 🔧 Final Checks
+1. **Functional tests**:
+   - Verify all components power on
+   - Check camera field of view
+   - Test feeding mechanism with empty tube first
+2. **Safety inspection**:
+   - No exposed high-voltage contacts
+   - All moving parts properly guarded
 
 ### Step 2: Electronic Connections
 ```cpp
