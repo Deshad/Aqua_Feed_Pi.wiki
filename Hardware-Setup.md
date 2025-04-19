@@ -47,7 +47,7 @@ All STL files are available in the [`3D_Files`](https://github.com/Deshad/Aqua_F
 
 ### Printing the Components
 - **Print in sections** due to 3D printer size limitations:
-  - Base plate (200mm × 200mm maximum)
+  - Base plate (256mm × 256mm maximum)
   - Side panels (print vertically for strength)
   - Top cover with feeding mechanism mount
 - **Recommended settings**:
@@ -60,7 +60,7 @@ All STL files are available in the [`3D_Files`](https://github.com/Deshad/Aqua_F
   1. Apply epoxy to mating surfaces
   2. Clamp parts together for 24 hours
   3. Wipe excess epoxy with isopropyl alcohol
-- **Waterproofing**:
+- **Waterproofing**:(If Possible)
   - Apply silicone sealant to all internal seams
   - Consider clear coat spray for exterior protection
 
@@ -68,7 +68,7 @@ All STL files are available in the [`3D_Files`](https://github.com/Deshad/Aqua_F
 
 ### Spiral Auger Assembly
 1. **Attach spiral to motor shaft**:
-   - Use set screw to secure spiral
+   - Use epoxy/glue to secure spiral
    - Apply thread locker (Loctite 243 recommended)
 2. **Align feeder tube**:
    - Maintain 1-2mm clearance around spiral
@@ -81,7 +81,7 @@ All STL files are available in the [`3D_Files`](https://github.com/Deshad/Aqua_F
 - **Installation steps**:
   1. Position motor in 3D-printed mount
   2. Align output shaft with feeder tube centerline
-  3. Secure with 4x M4 bolts (tighten diagonally)
+  
 - **Vibration isolation**:
   - Add rubber washers under mounting points
   - Consider vibration-damping feet
@@ -104,21 +104,21 @@ All STL files are available in the [`3D_Files`](https://github.com/Deshad/Aqua_F
   - Install heatsink on SoC
   - Add 5V fan if enclosure is sealed
 - **Ventilation**:
-  - Include vent holes near processor
+  - Included vent holes near processor and all around the case
   - Avoid blocking airflow with cables
 
 ## 📷 Camera & Sensors Installation
 
 ### Component Placement
 - **Under-feeder mounting**:
-  - Pi Camera: Center-aligned with feeding tube
-  - PIR Sensor: Offset 45° left for motion detection
-  - pH Sensor: Offset 45° right near water line
+  - Pi Camera: Center-aligned with feeding tube (location-at the end of the tube)
+  - PIR Sensor: Will be placed behind the camera
+  - pH Sensor: wire runs through the designed hole 
 - **Wiring channels**:
   - Dedicated tunnels below feeder tube
   - Strain relief at all entry points
 
-### Waterproofing Measures
+### Waterproofing Measures(Additional)
 - **Camera**:
   - Use waterproof case with glass lens
   - Apply dielectric grease to connector
@@ -126,7 +126,7 @@ All STL files are available in the [`3D_Files`](https://github.com/Deshad/Aqua_F
   - Seal cable entry point with silicone
   - Keep electronics above water line
 - **General**:
-  - Conformal coating for all PCBs
+  - Conformal coating for all PCBs(or epoxy)
   - Waterproof grommets for wire passthroughs
 
 ## 🔧 Final Checks
