@@ -18,7 +18,7 @@ Observing aquarium maintenance challenges at a hotel restaurant, where **20% of 
 ## 🛠️ Hardware Components  
 | Component | Purpose |  
 |-----------|---------|  
-| Raspberry Pi  | Central controller |  https://github.com/Deshad/Aqua_Feed_Pi/wiki/Hardware-Setup#%EF%B8%8F-raspberry-pi-installation
+| Raspberry Pi  | Central controller |  [OS installation](https://github.com/Deshad/Aqua_Feed_Pi/wiki/Hardware-Setup#%EF%B8%8F-raspberry-pi-installation)
 | Pi Camera | Fish detection via OpenCV |  
 | IR Sensor | Motion trigger for energy efficiency |  
 | DC Motor + Auger Screw | Food dispensing mechanism |  
