@@ -127,5 +127,5 @@ All STL files are available in the [`3D_Files`](https://github.com/Deshad/Aqua_F
 // Wiring Guide (simplified)
 // PIR Sensor: VCC → 3.3V, OUT → GPIO17, GND → GND
 // Motor: Positive → 5V, Negative → Transistor Collector, Base → GPIO4, Emitter → GND
-// ADS1115: V+ → 3.3V, SDA → GPIO2, SCL → GPIO3, GND → GND
+// ADS1115: VCC → 3.3V, SDA → GPIO2, SCL → GPIO3, GND → GND
 // pH Sensor: V+ → 3.3V, GND → GND, OUT → ADS1115 A0
