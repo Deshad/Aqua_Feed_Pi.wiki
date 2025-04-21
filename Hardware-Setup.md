@@ -71,6 +71,16 @@ All STL files are available in the [`3D_Files`](https://github.com/Deshad/Aqua_F
 
 ## 🖥️ Raspberry Pi Installation
 
+### Software Installation
+1. **Download the official OS installation tool**:
+   - https://www.raspberrypi.com/software/
+2. **Choose the Raspberry Pi Device**:
+   - (To be selected based on your device setup)
+3. **Choose OS**:
+   - Raspberry Pi OS (64-bit)
+4. **Storage selection**:
+   - Choose and flash the OS into a new SD card
+
 ### Mounting Procedure
 1. **Position the Pi**:
    - Align with pre-printed mounting holes
