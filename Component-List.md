@@ -9,7 +9,7 @@
 | **Raspberry Pi Camera** | £25 | [The Pi Hut](https://thepihut.com/products/raspberry-pi-noir-camera-module) | 8MP, 1080p30 | [Waterproof Case](https://thepihut.com/products/entaniya-waterproof-case-for-raspberry-pi-camera-modules?variant=42470018678979&country=GB&currency=GBP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gclid=CjwKCAiAlPu9BhAjEiwA5NDSA4lD_4ky4EY9h83_b9BPnp7wKDjvYRmKtOr_N-ApJxNGsRQJJAsfzBoCVHsQAvD_BwE) recommended |
 | **Camera Cable** | £2.70 | [The Pi Hut](https://thepihut.com/products/camera-adapter-cable-for-raspberry-pi-5) | 1m length | Pi 5 compatible |
 | **DC Motor** | £6.99 | [Switch Electronics](https://www.switchelectronics.co.uk/products/medium-torque-round-dc-motor-1-5v-to-4-5v-6600rpm) | 4.5V, 6600RPM | Requires Transistor control |
-| **ADS1115 ADC** | £8.99 | [The Pi Hut](https://thepihut.com/products/grove-4-channel-16-bit-adc-ads1115-with-a-programmable-amplifier-gain) |
+| **ADS1115 ADC** | £8.99 | [The Pi Hut](https://thepihut.com/products/grove-4-channel-16-bit-adc-ads1115-with-a-programmable-amplifier-gain) | 4 Channel 16-bit | I2C interface |
 
 ### Additional Requirements
 - **Power Supply**: 5V 3A USB-C for Raspberry Pi 5
