@@ -14,7 +14,9 @@ Observing aquarium maintenance challenges at a hotel restaurant, where **20% of 
 - 🐟 Scheduled and detection-based feeding  
 - 📊 Real-time water pH monitoring  
 - 📝 Activity logging with computer vision  
-[OS installation](https://github.com/Deshad/Aqua_Feed_Pi/wiki/Hardware-Setup#%EF%B8%8F-raspberry-pi-installation)
+
+## 🖥️ Raspberry Pi Installation
+- [OS installation](https://github.com/Deshad/Aqua_Feed_Pi/wiki/Hardware-Setup#%EF%B8%8F-raspberry-pi-installation)
 ## 🛠️ Hardware Components  
 | Component | Purpose |  
 |-----------|---------|  
