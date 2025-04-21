@@ -8,7 +8,7 @@
 | **Analog pH Sensor Kit** | £31.05 | [Farnell UK](https://uk.farnell.com/dfrobot/sen0161-v2/analogue-ph-sensor-meter-kit-v2/dp/3769978) | Range: 0-14pH, ±0.1pH accuracy | Includes probe and BNC connector |
 | **Raspberry Pi Camera** | £25 | [The Pi Hut](https://thepihut.com/products/raspberry-pi-noir-camera-module) | 8MP, 1080p30 | [Waterproof Case](https://thepihut.com/products/entaniya-waterproof-case-for-raspberry-pi-camera-modules?variant=42470018678979&country=GB&currency=GBP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gclid=CjwKCAiAlPu9BhAjEiwA5NDSA4lD_4ky4EY9h83_b9BPnp7wKDjvYRmKtOr_N-ApJxNGsRQJJAsfzBoCVHsQAvD_BwE) recommended |
 | **Camera Cable** | £2.70 | [The Pi Hut](https://thepihut.com/products/camera-adapter-cable-for-raspberry-pi-5) | 1m length | Pi 5 compatible |
-| **DC Motor** | £6.99 | [Switch Electronics](https://www.switchelectronics.co.uk/products/medium-torque-round-dc-motor-1-5v-to-4-5v-6600rpm) | 4.5V, 6600RPM | Requires MOSFET control |
+| **DC Motor** | £6.99 | [Switch Electronics](https://www.switchelectronics.co.uk/products/medium-torque-round-dc-motor-1-5v-to-4-5v-6600rpm) | 4.5V, 6600RPM | Requires Transistor control |
 | **ADS1115 ADC** | £8.99 | [Amazon UK](https://www.amazon.co.uk/Digital-ADS1115-4-Channel-Development-Converter/dp/B07QQTGC3W) | 16-bit, 4-channel | I2C interface |
 
 ### Additional Requirements
