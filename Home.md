@@ -22,7 +22,7 @@ Observing aquarium maintenance challenges at a hotel restaurant, where **20% of 
 |-----------|---------|  
 | Raspberry Pi  | Central controller |  
 | Pi Camera | Fish detection via OpenCV |  
-| IR Sensor | Motion trigger for energy efficiency |  
+| PIR Sensor | Motion trigger for energy efficiency |  
 | DC Motor + Auger Screw | Food dispensing mechanism |  
 | pH Sensor | Water quality monitoring |  
 
